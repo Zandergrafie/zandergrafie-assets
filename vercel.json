@@ -13,6 +13,84 @@
           "value": "*"
         }
       ]
+    },
+    {
+      "source": "/(.*)\\.jpg",
+      "headers": [
+        {
+          "key": "tdm-reservation",
+          "value": "1"
+        },
+        {
+          "key": "tdm-policy",
+          "value": "https://zandergrafie.de/bildrechte"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.jpeg",
+      "headers": [
+        {
+          "key": "tdm-reservation",
+          "value": "1"
+        },
+        {
+          "key": "tdm-policy",
+          "value": "https://zandergrafie.de/bildrechte"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.png",
+      "headers": [
+        {
+          "key": "tdm-reservation",
+          "value": "1"
+        },
+        {
+          "key": "tdm-policy",
+          "value": "https://zandergrafie.de/bildrechte"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.webp",
+      "headers": [
+        {
+          "key": "tdm-reservation",
+          "value": "1"
+        },
+        {
+          "key": "tdm-policy",
+          "value": "https://zandergrafie.de/bildrechte"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.avif",
+      "headers": [
+        {
+          "key": "tdm-reservation",
+          "value": "1"
+        },
+        {
+          "key": "tdm-policy",
+          "value": "https://zandergrafie.de/bildrechte"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.svg",
+      "headers": [
+        {
+          "key": "tdm-reservation",
+          "value": "1"
+        },
+        {
+          "key": "tdm-policy",
+          "value": "https://zandergrafie.de/bildrechte"
+        }
+      ]
     }
   ]
 }
